@@ -1,0 +1,572 @@
+
+/* ========================================
+   1. IDENTITE VISUELLE
+======================================== */
+
+:root {
+    --dark: #172b2a;
+    --dark-light: #24413d;
+    --green: #368574;
+    --green-light: #dcece5;
+    --cream: #f7f5ef;
+    --white: #ffffff;
+    --text: #344442;
+    --muted: #788582;
+    --border: #e5e8e2;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+    scroll-padding-top: 90px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background-color: var(--cream);
+    color: var(--text);
+    line-height: 1.7;
+}
+
+/* ========================================
+   2. NAVIGATION
+======================================== */
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 9%;
+    background-color: var(--dark);
+    color: var(--white);
+}
+
+nav h2 {
+    font-size: 22px;
+    letter-spacing: 1px;
+}
+
+nav ul {
+    display: flex;
+    align-items: center;
+    gap: 28px;
+    list-style: none;
+}
+
+nav a {
+    color: #dce7e3;
+    text-decoration: none;
+    font-size: 14px;
+    transition: color 0.3s;
+}
+
+nav a:hover {
+    color: #8bd4b8;
+}
+
+/* ========================================
+   3. SECTION PRESENTATION
+======================================== */
+
+.presentation {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 70px;
+    padding: 100px 12%;
+    min-height: 570px;
+    background-color: var(--dark);
+    color: var(--white);
+}
+
+.presentation-texte {
+    flex: 1.2;
+}
+
+.presentation-texte::before {
+    content: "PORTFOLIO PERSONNEL";
+    display: block;
+    color: #8bd4b8;
+    font-size: 12px;
+    letter-spacing: 4px;
+    font-weight: bold;
+    margin-bottom: 22px;
+}
+
+.presentation-texte h1 {
+    font-size: clamp(34px, 5vw, 58px);
+    line-height: 1.15;
+    margin-bottom: 18px;
+    color: var(--white);
+}
+
+.presentation-texte h2 {
+    color: #8bd4b8;
+    font-size: 22px;
+    font-weight: normal;
+    margin-bottom: 22px;
+}
+
+.presentation-texte p {
+    color: #c4d2cd;
+    max-width: 540px;
+    margin-bottom: 32px;
+}
+
+.presentation-image {
+    flex: 0.8;
+    display: flex;
+    justify-content: center;
+    position: relative;
+}
+
+.presentation-image img {
+    width: 290px;
+    height: 350px;
+    object-fit: cover;
+    border-radius: 145px 145px 25px 25px;
+    border: 5px solid rgba(255, 255, 255, 0.15);
+    box-shadow: 20px 20px 0 #368574;
+}
+
+/* ========================================
+   4. BOUTON PRINCIPAL
+======================================== */
+
+.bouton {
+    display: inline-block;
+    background-color: #8bd4b8;
+    color: var(--dark);
+    padding: 13px 27px;
+    border-radius: 5px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.bouton:hover {
+    background-color: var(--white);
+    transform: translateY(-4px);
+}
+
+/* ========================================
+   5. STYLE GENERAL DES SECTIONS
+======================================== */
+
+section {
+    padding: 85px 12%;
+}
+
+section h2 {
+    font-size: 34px;
+    color: var(--dark);
+    text-align: left;
+    margin-bottom: 38px;
+}
+
+section h2::after {
+    content: "";
+    display: block;
+    width: 55px;
+    height: 4px;
+    background-color: var(--green);
+    margin-top: 12px;
+}
+
+/* ========================================
+   6. FORMATION ET EXPERIENCES
+======================================== */
+
+#formation,
+#projets {
+    background-color: var(--cream);
+}
+
+#experience,
+#competences {
+    background-color: #edf2ed;
+}
+
+.formation-item,
+.experience-item,
+.projet-item {
+    background-color: var(--white);
+    padding: 30px;
+    border-radius: 8px;
+    border-left: 4px solid var(--green);
+    margin-bottom: 22px;
+    box-shadow: 0 8px 25px rgba(23, 43, 42, 0.05);
+    transition: transform 0.3s, box-shadow 0.3s;
+}
+
+.formation-item:hover,
+.experience-item:hover,
+.projet-item:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 12px 30px rgba(23, 43, 42, 0.1);
+}
+
+.formation-item h3,
+.experience-item h3,
+.projet-item h3 {
+    color: var(--dark);
+    font-size: 20px;
+    margin-bottom: 8px;
+}
+
+.formation-item p,
+.experience-item p,
+.projet-item p {
+    color: var(--muted);
+}
+
+/* ========================================
+   7. COMPETENCES - CSS GRID
+======================================== */
+
+.competences-liste {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 22px;
+}
+
+.competence {
+    background-color: var(--white);
+    padding: 30px 20px;
+    text-align: left;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    transition: 0.3s;
+}
+
+.competence:hover {
+    background-color: var(--dark);
+    transform: translateY(-6px);
+}
+
+.competence h3 {
+    color: var(--green);
+    font-size: 22px;
+    margin-bottom: 10px;
+}
+
+.competence p {
+    color: var(--muted);
+    font-size: 14px;
+}
+
+.competence:hover h3 {
+    color: #8bd4b8;
+}
+
+.competence:hover p {
+    color: #dce7e3;
+}
+
+/* ========================================
+   8. FORMULAIRE DE CONTACT
+======================================== */
+
+#contact {
+    background-color: var(--cream);
+}
+
+.contact-intro {
+    color: var(--muted);
+    margin-bottom: 35px;
+    max-width: 600px;
+    line-height: 1.7;
+}
+
+/* Conteneur des informations */
+.contact-container {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 20px;
+}
+
+/* Chaque information de contact */
+.contact-item {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    background-color: var(--white);
+    padding: 25px;
+    border-radius: 8px;
+    border: 1px solid var(--border);
+    transition: 0.3s;
+}
+
+/* Effet au passage de la souris */
+.contact-item:hover {
+    transform: translateY(-5px);
+    border-color: var(--green);
+    box-shadow: 0 8px 20px rgba(23, 43, 42, 0.08);
+}
+
+/* Icônes */
+.contact-icon {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 48px;
+    height: 48px;
+    background-color: var(--green-light);
+    color: var(--dark);
+    border-radius: 50%;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* Titres */
+.contact-item h3 {
+    color: var(--dark);
+    margin-bottom: 5px;
+}
+
+/* Informations et liens */
+.contact-item a,
+.contact-item p {
+    color: var(--muted);
+    text-decoration: none;
+    font-size: 14px;
+    overflow-wrap: anywhere;
+}
+
+/* Effet sur les liens */
+.contact-item a:hover {
+    color: var(--green);
+}
+
+/* Adaptation aux petits écrans */
+@media screen and (max-width: 650px) {
+    .contact-container {
+        grid-template-columns: 1fr;
+    }
+}
+
+/* ========================================
+   9. PIED DE PAGE
+======================================== */
+
+footer {
+    background-color: var(--dark);
+    color: #c4d2cd;
+    text-align: center;
+    padding: 28px 15px;
+    font-size: 14px;
+}
+
+/* ========================================
+   10. RESPONSIVE DESIGN
+======================================== */
+
+@media screen and (max-width: 900px) {
+
+    nav {
+        padding: 20px 5%;
+    }
+
+    nav ul {
+        gap: 15px;
+    }
+
+    .presentation {
+        padding: 75px 7%;
+        gap: 35px;
+    }
+
+    section {
+        padding: 70px 7%;
+    }
+
+    .competences-liste {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media screen and (max-width: 650px) {
+
+    nav {
+        flex-direction: column;
+        gap: 18px;
+    }
+
+    nav ul {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px 18px;
+    }
+
+    .presentation {
+        flex-direction: column-reverse;
+        text-align: center;
+        padding: 65px 7%;
+    }
+
+    .presentation-texte h1 {
+        font-size: 36px;
+    }
+
+    .presentation-texte p {
+        margin-left: auto;
+        margin-right: auto;
+    }
+
+    .presentation-image img {
+        width: 220px;
+        height: 260px;
+    }
+
+    section {
+        padding: 60px 7%;
+    }
+
+    section h2 {
+        font-size: 28px;
+    }
+
+    .competences-liste {
+        grid-template-columns: 1fr;
+    }
+
+    form {
+        padding: 22px;
+    }
+}
+
+/* =========================
+   BOUTONS JAVASCRIPT
+========================= */
+
+/* Bouton Mode sombre */
+#dark-mode-btn {
+    background-color: var(--green);
+    color: var(--white);
+    border: none;
+    padding: 10px 18px;
+    border-radius: 25px;
+    cursor: pointer;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+#dark-mode-btn:hover {
+    background-color: var(--green-light);
+    color: var(--dark);
+}
+
+/* Bouton Retour en haut */
+#top-btn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    background-color: var(--green);
+    color: var(--white);
+    border: none;
+    padding: 14px 20px;
+    border-radius: 30px;
+    cursor: pointer;
+    font-size: 14px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+#top-btn:hover {
+    background-color: var(--dark);
+    transform: translateY(-4px);
+}
+
+/* =========================
+   MODE SOMBRE - VERSION CORRIGEE
+========================= */
+
+body.dark-mode {
+    --cream: #121c1b;
+    --white: #1f302d;
+    --text: #e5eeea;
+    --muted: #b0c0ba;
+    --border: #344a44;
+    --green-light: #29443b;
+
+    background-color: var(--cream);
+    color: var(--text);
+}
+
+/* Toutes les sections */
+body.dark-mode section {
+    background-color: var(--cream);
+    color: var(--text);
+}
+
+/* Sections avec ancienne couleur fixe */
+body.dark-mode #experience,
+body.dark-mode #competences {
+    background-color: #172623;
+}
+
+/* Titres des sections */
+body.dark-mode section h2 {
+    color: #e5eeea;
+}
+
+/* Cartes */
+body.dark-mode .formation-item,
+body.dark-mode .experience-item,
+body.dark-mode .projet-item,
+body.dark-mode .competence,
+body.dark-mode .contact-item {
+    background-color: #1f302d;
+    border-color: #344a44;
+    color: #e5eeea;
+}
+
+/* Titres des cartes */
+body.dark-mode .formation-item h3,
+body.dark-mode .experience-item h3,
+body.dark-mode .projet-item h3,
+body.dark-mode .competence h3,
+body.dark-mode .contact-item h3 {
+    color: #a5d6c2;
+}
+
+/* Textes */
+body.dark-mode section p,
+body.dark-mode .contact-item a {
+    color: #b0c0ba;
+}
+
+/* Liens */
+body.dark-mode section a:hover {
+    color: #ffffff;
+}
+
+/* Navigation */
+body.dark-mode nav {
+    background-color: #101d1b;
+}
+
+/* Présentation */
+body.dark-mode .presentation {
+    background-color: #101d1b;
+}
+
+/* Footer */
+body.dark-mode footer {
+    background-color: #101d1b;
+    color: #c4d2cd;
+}
+
+/* Boutons */
+body.dark-mode #dark-mode-btn,
+body.dark-mode #top-btn {
+    background-color: #dcece5;
+    color: #172b2a;
+}
+
