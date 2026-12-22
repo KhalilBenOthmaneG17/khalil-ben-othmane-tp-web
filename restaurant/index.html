@@ -1,0 +1,181 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bollywood Flavors | Cuisine Indienne</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#accueil" class="logo">BOLLYWOOD FLAVORS</a>
+            <button class="menu-toggle" id="menu-toggle"
+             aria-label="Ouvrir le menu"
+             aria-expanded="false">
+             ☰
+            </button>
+            <ul class="nav-links">
+                <li><a href="#accueil">Accueil</a></li>
+                <li><a href="#menu">Notre Menu</a></li>
+                <li><a href="#histoire">Notre Histoire</a></li>
+                <li><a href="#reservation">Réservation</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+
+        <!-- Accueil -->
+        <section id="accueil" class="hero">
+            <div class="hero-content">
+                <p class="subtitle">LIGHTS • CAMERA • FLAVORS</p>
+                <h1>Le goût de l'Inde,<br>la magie de Bollywood.</h1>
+                <p>
+                    Découvrez un voyage culinaire au cœur
+                    des saveurs et des traditions indiennes.
+                </p>
+                <a href="#menu" class="btn">Découvrir notre menu</a>
+            </div>
+        </section>
+
+        <!-- Menu -->
+        <section id="menu" class="menu-section">
+            <h2>Nos Stars du Menu</h2>
+            <p>Chaque plat mérite son moment de gloire.</p>
+
+            <div class="menu-container">
+
+                <article class="menu-card">
+                    <img src="images/butter-chicken.jpg"
+                         alt="Butter Chicken indien">
+                    <h3>Butter Chicken</h3>
+                    <p>Poulet tendre dans une sauce crémeuse aux épices.</p>
+                    <span>28 DT</span>
+                </article>
+
+                <article class="menu-card">
+                    <img src="images/biryani.jpg"
+                         alt="Chicken Biryani indien">
+                    <h3>Chicken Biryani</h3>
+                    <p>Riz parfumé aux épices et au poulet.</p>
+                    <span>25 DT</span>
+                </article>
+
+                <article class="menu-card">
+                    <img src="images/tikka-masala.jpg"
+                         alt="Chicken Tikka Masala">
+                    <h3>Chicken Tikka Masala</h3>
+                    <p>Poulet grillé accompagné d'une sauce épicée.</p>
+                    <span>30 DT</span>
+                </article>
+
+                <article class="menu-card">
+                    <img src="images/samosa.jpg" alt="Samosas indiens">
+                    <h3>Indian Samosas</h3>
+                    <p>Feuilletés croustillants garnis de pommes de terre et d'épices.</p>
+                    <span>12 DT</span>
+                </article>
+
+                <article class="menu-card">
+                    <img src="images/palak-paneer.jpg" alt="Palak Paneer">
+                    <h3>Palak Paneer</h3>
+                    <p>Fromage indien dans une sauce crémeuse aux épinards.</p>
+                    <span>24 DT</span>
+                </article>
+
+                <article class="menu-card">
+                    <img src="images/tandoori.jpg" alt="Poulet Tandoori">
+                    <h3>Chicken Tandoori</h3>
+                    <p>Poulet mariné aux épices et grillé au four traditionnel.</p>
+                    <span>27 DT</span>
+                </article>
+
+                <article class="menu-card">
+                    <img src="images/naan.jpg" alt="Pain naan indien">
+                    <h3>Cheese Naan</h3>
+                    <p>Pain indien moelleux farci au fromage fondu.</p>
+                    <span>10 DT</span>
+                </article>
+
+                <article class="menu-card">
+                    <img src="images/gulab-jamun.jpg" alt="Gulab Jamun">
+                    <h3>Gulab Jamun</h3>
+                    <p>Petits beignets indiens au sirop parfumé à la cardamome.</p>
+                    <span>14 DT</span>
+                </article>
+
+                <article class="menu-card">
+                    <img src="images/mango-lassi.jpg" alt="Mango Lassi">
+                    <h3>Mango Lassi</h3>
+                    <p>Boisson traditionnelle indienne à base de mangue et de yaourt.</p>
+                    <span>9 DT</span>
+                </article>
+
+
+            </div>
+        </section>
+
+        <!-- Histoire -->
+        <section id="histoire" class="about-section">
+            <h2>Notre Histoire</h2>
+            <p>
+                Bollywood Flavors est un lieu où la magie du cinéma
+                indien rencontre la richesse de la gastronomie.
+                Chaque plat raconte une histoire et chaque saveur
+                vous transporte au cœur de l'Inde.
+            </p>
+        </section>
+
+        <!-- Réservation -->
+        <section id="reservation" class="reservation-section">
+            <h2>Réservez Votre Table</h2>
+            <p>Votre prochaine expérience culinaire commence ici.</p>
+
+            <form id="reservation-form">
+                <label for="nom">Nom complet</label>
+                <input type="text" id="nom" name="nom" required>
+
+                <label for="email">Adresse e-mail</label>
+                <input type="email" id="email" name="email" required>
+
+                <label for="date">Date de réservation</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="personnes">Nombre de personnes</label>
+                <input type="number" id="personnes"
+                       name="personnes" min="1" max="20" required>
+
+                <button type="submit">Réserver maintenant</button>
+                <p id="form-message"></p>
+            </form>
+        </section>
+
+        <!-- Contact -->
+        <section id="contact" class="contact-section">
+            <h2>Contactez-nous</h2>
+            <p>Adresse : Bizerte, Tunisie</p>
+            <p>Téléphone : +216 56 209 382</p>
+            <p>Email : contact@bollywoodflavors.com</p>
+        </section>
+
+    </main>
+    
+    <button id="back-to-top" aria-label="Retour en haut">
+       ↑
+    </button>
+
+    <footer>
+        <p>© 2026 Bollywood Flavors - Tous droits réservés.</p>
+        <p>Lights, Camera, Flavors!</p>
+    </footer>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
