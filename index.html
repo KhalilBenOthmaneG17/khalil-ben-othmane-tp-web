@@ -1,15 +1,138 @@
 
+
 <!DOCTYPE html>
 <html lang="fr">
 <head>
     <meta charset="UTF-8">
-    <meta http-equiv="refresh" content="0; url=cv-portfolio/">
-    <title>Mon CV Portfolio</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mes Projets Web</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: Georgia, serif;
+            background: #f2e8dc;
+            color: #30221f;
+        }
+
+        header {
+            background: #651e27;
+            color: #e9d8b9;
+            text-align: center;
+            padding: 70px 20px;
+        }
+
+        header h1 {
+            color: #d49a32;
+            font-size: 38px;
+            margin-bottom: 15px;
+        }
+
+        header p {
+            font-size: 18px;
+        }
+
+        .projects {
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 30px;
+            padding: 70px 20px;
+        }
+
+        .project-card {
+            background: white;
+            width: 330px;
+            padding: 35px 25px;
+            text-align: center;
+            border-radius: 15px;
+            border: 2px solid #d49a32;
+            box-shadow: 0 5px 20px #00000015;
+        }
+
+        .project-card h2 {
+            color: #651e27;
+            margin-bottom: 15px;
+        }
+
+        .project-card p {
+            margin-bottom: 25px;
+            line-height: 1.6;
+        }
+
+        .project-card a {
+            display: inline-block;
+            background: #651e27;
+            color: white;
+            text-decoration: none;
+            padding: 12px 25px;
+            border-radius: 5px;
+            transition: 0.3s;
+        }
+
+        .project-card a:hover {
+            background: #d49a32;
+            color: #30221f;
+        }
+
+        footer {
+            background: #30221f;
+            color: #e9d8b9;
+            text-align: center;
+            padding: 25px;
+        }
+
+        @media (max-width: 600px) {
+            header h1 {
+                font-size: 29px;
+            }
+
+            .project-card {
+                width: 100%;
+            }
+        }
+    </style>
 </head>
+
 <body>
-    <p>
-        Redirection vers mon CV Portfolio...
-        <a href="cv-portfolio/">Cliquez ici</a>
-    </p>
+
+    <header>
+        <h1>Bienvenue dans mes projets Web</h1>
+        <p>Découvrez mes réalisations en développement web.</p>
+    </header>
+
+    <main class="projects">
+
+        <article class="project-card">
+            <h2>Mon CV Portfolio</h2>
+            <p>
+                Un portfolio personnel présentant
+                mon parcours, mes compétences,
+                mes projets et mes informations de contact.
+            </p>
+            <a href="cv-portfolio/">Découvrir mon CV</a>
+        </article>
+
+        <article class="project-card">
+            <h2>Bollywood Flavors</h2>
+            <p>
+                Un site web original pour un restaurant
+                indien inspiré de l'univers du cinéma Bollywood.
+            </p>
+            <a href="restaurant/">Découvrir le restaurant</a>
+        </article>
+
+    </main>
+
+    <footer>
+        <p>© 2026 - Mes Projets Web</p>
+    </footer>
+
 </body>
 </html>
+
