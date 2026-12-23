@@ -1,0 +1,490 @@
+
+/* =========================
+   GENERAL
+========================= */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Georgia, serif;
+    background-color: #E9D8B9;
+    color: #30221F;
+    line-height: 1.6;
+}
+
+/* =========================
+   NAVIGATION
+========================= */
+
+header {
+    background-color: #651E27;
+    padding: 20px 8%;
+}
+
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+}
+
+.logo {
+    color: #D49A32;
+    font-size: 22px;
+    font-weight: bold;
+    text-decoration: none;
+    letter-spacing: 2px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 25px;
+}
+
+.nav-links a {
+    color: #E9D8B9;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #D49A32;
+}
+
+/* =========================
+   HERO SECTION
+========================= */
+
+.hero {
+    min-height: 600px;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+
+    background:
+        linear-gradient(rgba(35, 15, 12, 0.65),
+                        rgba(35, 15, 12, 0.75)),
+        url("../images/hero-india.jpg");
+
+    background-size: cover;
+    background-position: center;
+    color: white;
+}
+
+.hero-content {
+    max-width: 650px;
+}
+
+.subtitle {
+    color: #D49A32;
+    letter-spacing: 5px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.hero h1 {
+    font-size: 55px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+}
+
+.hero-content > p:not(.subtitle) {
+    font-size: 18px;
+    margin-bottom: 30px;
+}
+
+.btn {
+    display: inline-block;
+    background-color: #D49A32;
+    color: #30221F;
+    padding: 13px 28px;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 4px;
+    transition: 0.3s;
+}
+
+.btn:hover {
+    background-color: #B95D32;
+    color: white;
+    transform: translateY(-3px);
+}
+
+/* =========================
+   MENU SECTION
+========================= */
+
+.menu-section {
+    padding: 80px 8%;
+    text-align: center;
+}
+
+.menu-section h2,
+.about-section h2,
+.reservation-section h2,
+.contact-section h2 {
+    color: #651E27;
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.menu-container {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+    margin-top: 45px;
+}
+
+.menu-card {
+    background-color: #fff9ed;
+    border: 2px solid #D49A32;
+    border-radius: 10px;
+    overflow: hidden;
+    padding-bottom: 25px;
+    transition: 0.3s;
+}
+
+.menu-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 10px 25px rgba(48, 34, 31, 0.2);
+}
+
+.menu-card img {
+    width: 100%;
+    height: 230px;
+    object-fit: cover;
+}
+
+.menu-card h3 {
+    color: #651E27;
+    font-size: 23px;
+    margin: 15px 10px 8px;
+}
+
+.menu-card p {
+    padding: 0 15px;
+    margin-bottom: 15px;
+}
+
+.menu-card span {
+    color: #B95D32;
+    font-size: 20px;
+    font-weight: bold;
+}
+
+/* =========================
+   ABOUT SECTION
+========================= */
+
+.about-section {
+    background-color: #651E27;
+    color: #E9D8B9;
+    text-align: center;
+    padding: 80px 15%;
+}
+
+.about-section h2 {
+    color: #D49A32;
+}
+
+.about-section p {
+    font-size: 18px;
+    max-width: 800px;
+    margin: auto;
+}
+
+/* =========================
+   RESERVATION SECTION
+========================= */
+
+.reservation-section {
+    padding: 80px 20px;
+    text-align: center;
+}
+
+#reservation-form {
+    max-width: 550px;
+    margin: 35px auto 0;
+    background-color: #fff9ed;
+    padding: 35px;
+    border-radius: 10px;
+    border: 2px solid #D49A32;
+    text-align: left;
+}
+
+#reservation-form label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+    color: #651E27;
+}
+
+#reservation-form input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #B95D32;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+#reservation-form button {
+    width: 100%;
+    margin-top: 25px;
+    padding: 14px;
+    background-color: #651E27;
+    color: #E9D8B9;
+    border: none;
+    border-radius: 5px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+#reservation-form button:hover {
+    background-color: #B95D32;
+}
+
+/* =========================
+   CONTACT SECTION
+========================= */
+
+.contact-section {
+    background-color: #D8C29D;
+    text-align: center;
+    padding: 60px 20px;
+}
+
+.contact-section p {
+    margin: 10px 0;
+}
+
+/* =========================
+   FOOTER
+========================= */
+
+footer {
+    background-color: #30221F;
+    color: #E9D8B9;
+    text-align: center;
+    padding: 25px;
+}
+
+footer p:last-child {
+    color: #D49A32;
+    font-style: italic;
+    margin-top: 5px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media (max-width: 900px) {
+    .navbar {
+        flex-direction: column;
+    }
+
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .menu-container {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 600px) {
+    header {
+        padding: 20px 5%;
+    }
+
+    .nav-links {
+        gap: 12px;
+        font-size: 14px;
+    }
+
+    .hero {
+        min-height: 500px;
+        padding: 60px 7%;
+    }
+
+    .hero h1 {
+        font-size: 36px;
+    }
+
+    .menu-container {
+        grid-template-columns: 1fr;
+    }
+
+    .menu-section h2,
+    .about-section h2,
+    .reservation-section h2,
+    .contact-section h2 {
+        font-size: 29px;
+    }
+
+    .about-section {
+        padding: 60px 8%;
+    }
+
+    #reservation-form {
+        padding: 22px;
+    }
+}
+
+/* =========================
+   INDIAN DECORATIVE BACKGROUND
+========================= */
+
+/* Décoration générale */
+body {
+    background-color: #E9D8B9;
+
+    background-image:
+        radial-gradient(circle at 10% 20%,
+        rgba(212, 154, 50, 0.12) 2px,
+        transparent 3px),
+        radial-gradient(circle at 90% 80%,
+        rgba(185, 93, 50, 0.10) 2px,
+        transparent 3px);
+
+    background-size: 35px 35px, 45px 45px;
+}
+
+/* Menu avec motif décoratif */
+.menu-section {
+    background:
+        radial-gradient(circle at top left,
+        rgba(212, 154, 50, 0.18),
+        transparent 35%),
+        radial-gradient(circle at bottom right,
+        rgba(185, 93, 50, 0.12),
+        transparent 35%),
+        #E9D8B9;
+
+    border-top: 5px double #D49A32;
+    border-bottom: 5px double #D49A32;
+}
+
+/* Décoration des titres */
+.menu-section h2::after,
+.about-section h2::after,
+.reservation-section h2::after,
+.contact-section h2::after {
+    content: " ✦ ❖ ✦ ";
+    display: block;
+    color: #D49A32;
+    font-size: 20px;
+    margin-top: 8px;
+}
+
+/* Cartes avec bordure dorée */
+.menu-card {
+    border: 2px solid #D49A32;
+    box-shadow: 0 5px 15px rgba(48, 34, 31, 0.10);
+}
+
+/* Décoration de la section histoire */
+.about-section {
+    background:
+        radial-gradient(circle at 15% 50%,
+        rgba(212, 154, 50, 0.18),
+        transparent 30%),
+        #651E27;
+
+    border-top: 5px double #D49A32;
+    border-bottom: 5px double #D49A32;
+}
+
+/* Décoration du formulaire */
+#reservation-form {
+    box-shadow: 0 8px 25px rgba(48, 34, 31, 0.15);
+}
+
+/* MENU MOBILE */
+
+.menu-toggle {
+    display: none;
+    background-color: #D49A32;
+    color: #651E27;
+    border: none;
+    padding: 8px 14px;
+    font-size: 24px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+#form-message {
+    margin-top: 15px;
+    font-weight: bold;
+    text-align: center;
+}
+
+@media (max-width: 600px) {
+
+    .navbar {
+        flex-direction: row;
+        flex-wrap: wrap;
+    }
+
+    .menu-toggle {
+        display: block;
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        text-align: center;
+        padding: 15px;
+        background-color: #651E27;
+    }
+
+    .nav-links.active {
+        display: flex;
+    }
+}
+
+/* =========================
+   BACK TO TOP BUTTON
+========================= */
+
+#back-to-top {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+
+    width: 48px;
+    height: 48px;
+
+    background-color: #D49A32;
+    color: #651E27;
+
+    border: 2px solid #651E27;
+    border-radius: 50%;
+
+    font-size: 26px;
+    font-weight: bold;
+
+    cursor: pointer;
+    display: none;
+
+    z-index: 1000;
+    transition: 0.3s;
+}
+
+#back-to-top:hover {
+    background-color: #651E27;
+    color: #D49A32;
+    transform: translateY(-5px);
+}
