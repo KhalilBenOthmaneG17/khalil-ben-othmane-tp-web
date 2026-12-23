@@ -1,5 +1,4 @@
-
-
+```html
 <!DOCTYPE html>
 <html lang="fr">
 <head>
@@ -16,84 +15,92 @@
 
         body {
             font-family: Georgia, serif;
-            background: #f2e8dc;
-            color: #30221f;
+            min-height: 100vh;
+            background: linear-gradient(135deg, #211b35, #49345f, #80518a);
+            color: white;
+            padding: 50px 20px;
         }
 
         header {
-            background: #651e27;
-            color: #e9d8b9;
             text-align: center;
-            padding: 70px 20px;
+            margin-bottom: 50px;
         }
 
         header h1 {
-            color: #d49a32;
-            font-size: 38px;
+            font-size: 42px;
             margin-bottom: 15px;
+            color: #ffd68a;
         }
 
         header p {
-            font-size: 18px;
+            font-size: 17px;
+            color: #eee0f5;
         }
 
         .projects {
-            display: flex;
-            justify-content: center;
-            flex-wrap: wrap;
-            gap: 30px;
-            padding: 70px 20px;
+            max-width: 1100px;
+            margin: auto;
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+            gap: 25px;
         }
 
         .project-card {
-            background: white;
-            width: 330px;
-            padding: 35px 25px;
+            background: rgba(255, 255, 255, 0.12);
+            border: 1px solid rgba(255, 255, 255, 0.25);
+            border-radius: 22px;
+            padding: 30px;
             text-align: center;
-            border-radius: 15px;
-            border: 2px solid #d49a32;
-            box-shadow: 0 5px 20px #00000015;
+            transition: 0.3s;
+            backdrop-filter: blur(10px);
+        }
+
+        .project-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.2);
+        }
+
+        .project-card .icon {
+            font-size: 50px;
+            margin-bottom: 20px;
         }
 
         .project-card h2 {
-            color: #651e27;
+            color: #ffd68a;
             margin-bottom: 15px;
         }
 
         .project-card p {
-            margin-bottom: 25px;
+            color: #eee0f5;
             line-height: 1.6;
+            margin-bottom: 25px;
         }
 
         .project-card a {
             display: inline-block;
-            background: #651e27;
-            color: white;
             text-decoration: none;
-            padding: 12px 25px;
-            border-radius: 5px;
+            background: #ffd68a;
+            color: #30213d;
+            padding: 12px 24px;
+            border-radius: 25px;
+            font-weight: bold;
             transition: 0.3s;
         }
 
         .project-card a:hover {
-            background: #d49a32;
-            color: #30221f;
+            background: #ffad8e;
+            transform: scale(1.05);
         }
 
         footer {
-            background: #30221f;
-            color: #e9d8b9;
             text-align: center;
-            padding: 25px;
+            margin-top: 55px;
+            color: #d9c8e8;
         }
 
         @media (max-width: 600px) {
             header h1 {
-                font-size: 29px;
-            }
-
-            .project-card {
-                width: 100%;
+                font-size: 30px;
             }
         }
     </style>
@@ -103,36 +110,41 @@
 
     <header>
         <h1>Bienvenue dans mes projets Web</h1>
-        <p>Découvrez mes réalisations en développement web.</p>
+        <p>Découvrez les projets que j'ai réalisés en développement Web.</p>
     </header>
 
     <main class="projects">
 
-        <article class="project-card">
+        <section class="project-card">
+            <div class="icon">👨‍💻</div>
             <h2>Mon CV Portfolio</h2>
-            <p>
-                Un portfolio personnel présentant
-                mon parcours, mes compétences,
-                mes projets et mes informations de contact.
-            </p>
+            <p>Découvrez mon parcours, mes compétences, mes formations et mes projets.</p>
             <a href="cv-portfolio/">Découvrir mon CV</a>
-        </article>
+        </section>
 
-        <article class="project-card">
-            <h2>Bollywood Flavors</h2>
-            <p>
-                Un site web original pour un restaurant
-                indien inspiré de l'univers du cinéma Bollywood.
-            </p>
+        <section class="project-card">
+            <div class="icon">🍛</div>
+            <h2>BOLLYWOOD FLAVORS</h2>
+            <p>Un voyage au cœur de la gastronomie indienne et de la magie du cinéma Bollywood.</p>
             <a href="restaurant/">Découvrir le restaurant</a>
-        </article>
+        </section>
+
+        <section class="project-card">
+            <div class="icon">✨</div>
+            <h2>TASKORA</h2>
+            <p>Une application colorée pour organiser vos tâches, suivre votre progression et gérer vos priorités.</p>
+            <a href="todo-list/">Découvrir TASKORA</a>
+        </section>
 
     </main>
 
     <footer>
-        <p>© 2026 - Mes Projets Web</p>
+        <p>© 2026 - Mes Projets Web | Réalisé avec HTML, CSS et JavaScript</p>
     </footer>
 
 </body>
 </html>
+```
+
+
 
