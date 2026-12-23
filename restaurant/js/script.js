@@ -32,6 +32,7 @@ links.forEach(function(link) {
 });
 
 
+
 // ===============================
 // 2. RESERVATION FORM
 // ===============================
@@ -43,13 +44,13 @@ reservationForm.addEventListener("submit", function(event) {
     event.preventDefault();
 
     const nom = document.getElementById("nom").value.trim();
-    const email = document.getElementById("email").value.trim();
+    const telephone = document.getElementById("telephone").value.trim();
     const date = document.getElementById("date").value;
     const personnes = document.getElementById("personnes").value;
 
     const message = document.getElementById("form-message");
 
-    if (nom === "" || email === "" || date === "" || personnes === "") {
+    if (nom === "" || telephone === "" || date === "" || personnes === "") {
 
         message.textContent = "Veuillez remplir tous les champs.";
         message.style.color = "red";
@@ -57,6 +58,18 @@ reservationForm.addEventListener("submit", function(event) {
         return;
     }
 
+    // Vérification du numéro de téléphone
+    const telephoneValide = /^\+?[0-9\s-]{8,15}$/.test(telephone);
+
+    if (!telephoneValide) {
+
+        message.textContent = "Veuillez saisir un numéro de téléphone valide.";
+        message.style.color = "red";
+
+        return;
+    }
+
+    // Vérification de la date
     const dateReservation = new Date(date + "T00:00:00");
     const aujourdHui = new Date();
     aujourdHui.setHours(0, 0, 0, 0);
@@ -77,6 +90,7 @@ reservationForm.addEventListener("submit", function(event) {
     reservationForm.reset();
 
 });
+
 
 // ===============================
 // 3. BACK TO TOP
