@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>DUEL ARENA | Rock Paper Scissors</title>
+
+    <!-- Police Google -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Orbitron:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Fichier CSS -->
+    <link rel="stylesheet" href="css/style.css">
+
+    <!-- Fichier JavaScript -->
+    <script src="js/script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- Effets lumineux du background -->
+    <div class="background-effects">
+        <div class="glow glow-purple"></div>
+        <div class="glow glow-blue"></div>
+    </div>
+
+    <!-- Barre de navigation -->
+    <header class="top-bar">
+        <a href="#" class="logo">
+            <span class="logo-icon">⚡</span>
+            DUEL<span>ARENA</span>
+        </a>
+
+        <div class="game-status">
+            <span class="status-dot"></span>
+            GAME ONLINE
+        </div>
+    </header>
+
+    <main class="game-container">
+
+        <!-- Introduction -->
+        <section class="hero">
+            <p class="eyebrow">THE ULTIMATE BATTLE</p>
+
+            <h1>ROCK PAPER <span>SCISSORS</span></h1>
+
+            <p class="hero-description">
+                Choose your weapon. Challenge the AI. Claim victory.
+            </p>
+        </section>
+
+        <!-- Tableau des scores -->
+        <section class="scoreboard">
+
+            <div class="score-card player-score">
+                <p class="score-label">PLAYER</p>
+                <h2 id="player-score">0</h2>
+                <span class="score-caption">YOUR SCORE</span>
+            </div>
+
+            <div class="versus">
+                <span>VS</span>
+            </div>
+
+            <div class="score-card computer-score">
+                <p class="score-label">COMPUTER</p>
+                <h2 id="computer-score">0</h2>
+                <span class="score-caption">AI SCORE</span>
+            </div>
+
+        </section>
+
+        <!-- Zone de jeu -->
+        <section class="battle-section">
+
+            <div class="battle-heading">
+                <span class="live-dot"></span>
+                CHOOSE YOUR WEAPON
+            </div>
+
+            <div class="choices">
+
+                <button class="choice-card" data-choice="rock">
+                    <span class="choice-number">01</span>
+                    <span class="choice-icon">✊</span>
+                    <span class="choice-name">ROCK</span>
+                    <span class="choice-hint">Pierre</span>
+                </button>
+
+                <button class="choice-card" data-choice="paper">
+                    <span class="choice-number">02</span>
+                    <span class="choice-icon">✋</span>
+                    <span class="choice-name">PAPER</span>
+                    <span class="choice-hint">Feuille</span>
+                </button>
+
+                <button class="choice-card" data-choice="scissors">
+                    <span class="choice-number">03</span>
+                    <span class="choice-icon">✌️</span>
+                    <span class="choice-name">SCISSORS</span>
+                    <span class="choice-hint">Ciseaux</span>
+                </button>
+
+            </div>
+
+        </section>
+
+        <!-- Résultat du duel -->
+        <section class="result-panel">
+
+            <p class="result-label">BATTLE RESULT</p>
+
+            <div class="battle-display">
+
+                <div class="fighter">
+                    <span class="fighter-name">YOU</span>
+                    <div class="fighter-choice" id="player-choice">?</div>
+                </div>
+
+                <div class="battle-vs">VS</div>
+
+                <div class="fighter">
+                    <span class="fighter-name">AI</span>
+                    <div class="fighter-choice" id="computer-choice">?</div>
+                </div>
+
+            </div>
+
+            <h2 id="result-message">READY TO FIGHT?</h2>
+
+            <p id="result-description">
+                Select your weapon to start the battle.
+            </p>
+
+        </section>
+
+        <!-- Progression de la partie -->
+        <section class="match-info">
+
+            <div class="match-text">
+                <span>MATCH PROGRESS</span>
+                <strong id="round-counter">WINS 0 / 6</strong>
+            </div>
+
+            <div class="progress-track">
+                <div class="progress-fill" id="progress-fill"></div>
+            </div>
+
+            <button id="reset-btn" class="reset-button">
+                ↻ NEW GAME
+            </button>
+
+        </section>
+
+        <!-- Historique -->
+        <section class="history-section">
+
+            <div class="history-header">
+                <h3>BATTLE HISTORY</h3>
+                <span id="history-count">0 ROUNDS</span>
+            </div>
+
+            <div id="history-list" class="history-list">
+                <p class="empty-history">
+                    No battles yet. Your story starts here.
+                </p>
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <p>DUEL ARENA © 2026 — BUILT FOR CHAMPIONS</p>
+    </footer>
+
+</body>
+</html>
