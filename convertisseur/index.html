@@ -1,0 +1,116 @@
+
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UNITIFY - Convertisseur d'unités</title>
+
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="header">
+        <h1>UNITIFY</h1>
+        <p>Convertissez vos unités en toute simplicité</p>
+    </header>
+
+    <main class="container">
+
+        <section class="converter-card">
+
+            <div class="card-title">
+                <h2>Convertisseur intelligent</h2>
+                <p>Choisissez une catégorie et vos unités</p>
+            </div>
+
+            <div class="category-selector">
+                <button class="category-btn active" data-category="length">
+                    📏 Longueur
+                </button>
+
+                <button class="category-btn" data-category="weight">
+                    ⚖️ Masse
+                </button>
+
+                <button class="category-btn" data-category="temperature">
+                    🌡️ Température
+                </button>
+            </div>
+
+            <div class="conversion-area">
+
+                <div class="input-group">
+                    <label for="value">Valeur à convertir</label>
+                    <input type="number" id="value" placeholder="Entrez une valeur">
+                </div>
+
+                <div class="units">
+
+                    <div class="input-group">
+                        <label for="from-unit">De</label>
+                        <select id="from-unit">
+                            <option value="m">Mètre (m)</option>
+                            <option value="km">Kilomètre (km)</option>
+                            <option value="cm">Centimètre (cm)</option>
+                        </select>
+                    </div>
+
+                    <button id="swap-btn" title="Inverser les unités">
+                        ⇄
+                    </button>
+
+                    <div class="input-group">
+                        <label for="to-unit">Vers</label>
+                        <select id="to-unit">
+                            <option value="km">Kilomètre (km)</option>
+                            <option value="m">Mètre (m)</option>
+                            <option value="cm">Centimètre (cm)</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="action-buttons">
+                   <button id="convert-btn">
+                     Convertir maintenant ✨
+                   </button>
+
+                   <button id="clear-btn">
+                    Effacer
+                   </button>
+                </div>
+
+                <div class="result-box">
+                    <p>Résultat de la conversion</p>
+                    <h2 id="result">0</h2>
+                    <span id="result-unit"></span>
+                </div>
+
+                <p id="error-message"></p>
+                <section class="history-section">
+                    <div class="history-header">
+                       <h3>Historique des conversions</h3>
+                       <button id="clear-history-btn">Vider l'historique</button>
+                    </div>
+  
+                    <div id="history-list">
+                       <p class="empty-history">Aucune conversion pour le moment.</p>
+                    </div>
+                </section>
+
+            </div>
+
+        </section>
+
+        <footer>
+            <p>© 2026 UNITIFY - Tous droits réservés</p>
+        </footer>
+
+    </main>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
